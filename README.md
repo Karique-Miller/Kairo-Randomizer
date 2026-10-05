@@ -1,6 +1,6 @@
 # Kairo Randomizer
 
-Kairo Randomizer is a custom desktop application written in **Python** that lets users find a random Steam game based on their entered prefrences
+Kairo Randomizer is a custom desktop application written in **Python** that lets users find a random Steam game based on their entered preferences
 
 ---
 
@@ -18,7 +18,7 @@ Kairo Randomizer is a custom desktop application written in **Python** that lets
 
 ## Overview
 
-Kairo Randomizer is designed to be a quick and easy way for users to find a new game to play. It can find you a game to play based on the price and length of gameplay, and when your ready it can take you directly to the Steam page.
+Kairo Randomizer is designed to be a quick and easy way for users to find a new game to play. It can find you a game to play based on the price and length of gameplay, and when you're ready it can take you directly to the Steam page.
 ---
 
 ## Features
@@ -42,7 +42,7 @@ I built Kairo Randomizer to fix the feeling of not knowing what to play next
 4. Process management (launching external Steam page).  
 5. Clean, modular code architecture and state management.
 
-This project was particularly helpful in expanding my familiarity of using API's and searching databases.
+This project was particularly helpful in expanding my familiarity of using APIs and searching databases.
 ---
 
 ## Technical Details
@@ -58,7 +58,7 @@ This project was particularly helpful in expanding my familiarity of using API's
 ## Installation
 
 1. Download the .zip file.
-2. Extract it to your desiered location.
+2. Extract it to your desired location.
 3. Open the Kairo Randomizer folder.
 4. Launch the .exe file.
 
